@@ -22,7 +22,7 @@ window.KIIISK_TROPHIES = {
     kfc: {
         name: "Kiiisk Fall Cup 2026",
         series: "Kiiisk Fall Cup",
-        image: "../Image/Trophies/Kiskfall.png",
+        image: "../Image/Trophies/kiskfall.png",
         date: "26–27 Сентября 2026",
         href: "../tournament-kiiisk-6.html"
 

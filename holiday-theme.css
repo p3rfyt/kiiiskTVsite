@@ -1,0 +1,22 @@
+/* kiiiskTV Christmas celebration — additive, decorative only */
+:root { --xmas-red:#d9364f; --xmas-gold:#f4cf64; --xmas-green:#1f9d65; }
+body.page-body { background-image:radial-gradient(ellipse at 12% 0%,rgba(190,38,60,.16),transparent 30%),radial-gradient(ellipse at 88% 2%,rgba(30,145,85,.16),transparent 32%),linear-gradient(180deg,rgba(11,25,21,.22),transparent 40%); }
+/* Soft snow layers */
+body.page-body::before { content:""; position:fixed; inset:0; pointer-events:none; z-index:9988; opacity:.55; background-image:radial-gradient(circle,rgba(255,255,255,.85) 1.3px,transparent 2px),radial-gradient(circle,rgba(255,255,255,.65) 1px,transparent 1.8px),radial-gradient(circle,rgba(220,245,255,.7) 2px,transparent 3px); background-size:82px 96px,151px 173px,233px 251px; background-position:0 0,42px 23px,88px 120px; animation:xmas-snow-fall 22s linear infinite; }
+body.page-body::after { content:"";position:fixed;top:0;left:0;right:0;height:4px;pointer-events:none;z-index:9999;background:linear-gradient(90deg,#b9253c,#e7c35c,#188b55,#e7c35c,#b9253c);box-shadow:0 2px 12px rgba(225,60,80,.22); }
+.xmas-garland { position:fixed;top:0;left:0;width:100%;height:76px;z-index:10000;pointer-events:none;overflow:visible;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3)); }
+.xmas-garland .wire { fill:none;stroke:#174b34;stroke-width:5;stroke-linecap:round; }
+.xmas-garland .light { animation:xmas-light-glow 1.8s ease-in-out infinite alternate; }
+.xmas-garland .light:nth-of-type(2n){animation-delay:.35s}.xmas-garland .light:nth-of-type(3n){animation-delay:.8s}.xmas-garland .light:nth-of-type(4n){animation-delay:1.15s}
+.xmas-decor { position:fixed;right:12px;bottom:10px;width:104px;height:140px;z-index:9987;pointer-events:none;opacity:.84;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35));transition:opacity .3s; }
+.xmas-decor svg{width:100%;height:100%}.xmas-decor .star{animation:xmas-star 2.4s ease-in-out infinite alternate;transform-origin:center;}
+body.xmas-home .xmas-decor{width:124px;height:166px;right:18px;bottom:14px;}
+body.xmas-tournament .xmas-decor{width:92px;height:126px;right:8px;bottom:8px;opacity:.72;}
+body.xmas-player .xmas-decor{width:110px;height:145px;right:12px;bottom:10px;}
+body.xmas-gallery .xmas-decor{right:auto;left:12px;}
+.xmas-snow-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9989;}
+@keyframes xmas-snow-fall{from{background-position:0 -100px,42px -180px,88px -250px}to{background-position:80px 900px,-110px 1300px,190px 1700px}}
+@keyframes xmas-light-glow{from{opacity:.65;filter:brightness(.8)}to{opacity:1;filter:brightness(1.5) drop-shadow(0 0 5px currentColor)}}
+@keyframes xmas-star{from{transform:scale(.9) rotate(-8deg)}to{transform:scale(1.12) rotate(8deg)}}
+@media(max-width:700px){.xmas-garland{height:54px}.xmas-decor{width:72px;height:100px;right:4px;bottom:4px;opacity:.55}body.xmas-home .xmas-decor{width:84px;height:112px}.xmas-snow-canvas{opacity:.7}}
+@media(prefers-reduced-motion:reduce){body.page-body::before,.xmas-garland .light,.xmas-decor .star{animation:none!important}}
