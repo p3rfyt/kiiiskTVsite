@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perf Team — kiiiskTV</title>
+    <link rel="icon" href="../Image/favicon.png">
+    <link rel="stylesheet" href="../holiday-theme.css?v=3">
+    <link rel="stylesheet" href="../style.css?v=7">
+    <link rel="stylesheet" href="../trophies.css?v=2">
+    <link rel="stylesheet" href="../team-profile.css?v=2">
+</head>
+<body class="page-body" data-team-id="perf-team">
+<header class="header">
+    <div class="header-container">
+        <a href="../index.html" class="logo-link"><div class="logo-badge">k</div><span class="logo-text">kiiisk<span class="logo-highlight">TV</span></span></a>
+        <nav class="nav-links">
+            <a href="../index.html" class="nav-item">Главная</a>
+            <a href="../players.html" class="nav-item">Рейтинг</a>
+            <a href="../all-players.html" class="nav-item">Все игроки</a>
+            <a href="../komands.html" class="nav-item nav-item-active">Команды</a>
+            <a href="../tournaments.html" class="nav-item">Турниры</a>
+        </nav>
+    </div>
+</header>
+<main class="team-profile-page">
+    <a class="team-profile-back" href="../komands.html">← Все команды</a>
+
+    <!-- 5 постоянных мест состава. Если игрока нет — оставь слот пустым. -->
+    <section class="team-lineup" aria-label="Состав команды">
+        <div class="team-lineup-slot">
+            <div class="team-lineup-photo"><img src="../Image/Players/perf.png" alt="p3rf"></div>
+            <span class="team-lineup-nickname">p3rf</span>
+        </div>
+        
+        <div class="team-lineup-slot is-empty"></div>
+        <div class="team-lineup-slot is-empty"></div>
+        <div class="team-lineup-slot is-empty"></div>
+    </section>
+
+    <section class="team-identity-panel">
+        <div class="team-identity-logo"><img src="../Image/Teams/perf-team.svg" alt="Логотип Perf Team"></div>
+        <div class="team-identity-copy"><span class="team-kicker"></span><h1>Perf Team</h1><p>Командный профиль</p></div>
+        <div class="team-rank-box"><span>МЕСТО В РЕЙТИНГЕ</span><strong>1</strong></div>
+    </section>
+
+    <section class="team-profile-section team-trophies-block">
+        <div class="team-section-heading"><div><span class="team-kicker"></span><h2>Трофеи команды</h2></div><span class="team-section-caption">Победы в турнирах</span></div>
+        <div id="teamTrophyRibbon"></div>
+    </section>
+
+    <!--
+      ДАННЫЕ КОМАНДЫ — редактируй прямо здесь в HTML:
+      Игрок: { "name": "ник", "status": "former" } — бывший; "current" — действующий.
+      Название: { "name": "старое название", "year": 2024 }.
+      Место: { "tournament": "название турнира", "place": 1, "year": 2026 }.
+      Чтобы добавить запись, вставь объект между [ ] и раздели записи запятыми.
+      В place указывай место числом (1, 2) или диапазоном (3-4, 5-8).
+    -->
+    <script type="application/json" id="teamProfileData">
+    {
+      "players": [
+        { "name": "p3rf", "status": "current" },
+        { "name": "pinkman", "status": "former" },
+        { "name": "Shitsuren", "status": "former" },
+        { "name": "Qwerenty", "status": "former" },
+        { "name": "Leonid_Ivanovich", "status": "former" }
+      ],
+      "nameHistory": [
+      { "name": "perf team", "year": "2025" },
+      { "name": "Sigarra", "year": 2024 }
+      ],
+      "placementHistory": [
+      { "tournament": "Kiiisk School Cup", "place": 1, "year": 2026 },
+      { "tournament": "Kiiisk Fall Cup 2026", "place": 2, "year": 2026 },
+      { "tournament": "Kiiisk Duo Cup 5", "place": 5, "year": 2026 },
+      { "tournament": "Kiiisk Duo Cup 3", "place": 1, "year": 2026 },
+      { "tournament": "Kiiisk Duo Cup 1", "place": 3, "year": 2026 },
+      { "tournament": "Kiiisk Wingman 2.0", "place": 1, "year": 2024 }
+      ]
+    }
+    </script>
+
+    <section class="team-history-layout">
+        <div class="team-profile-section team-players-block">
+            <div class="team-section-heading"><div><span class="team-kicker"></span><h2>История игроков</h2></div></div>
+            <div class="team-player-history-list" id="teamPlayerHistory">
+            </div>
+        </div>
+
+        <div class="team-history-charts">
+            <div class="team-profile-section team-name-history-block">
+                <div class="team-section-heading"><div><span class="team-kicker"></span><h2>История названий</h2></div></div>
+                <div class="team-name-chart" id="teamNameChart">
+                    <div class="team-chart-empty"><span class="team-chart-mark">↗</span><strong>История названий пока не заполнена</strong><small>Добавь старые названия и годы в данных страницы</small></div>
+                </div>
+            </div>
+            <div class="team-profile-section team-placement-history-block">
+                <div class="team-section-heading"><div><span class="team-kicker"></span><h2>История мест</h2></div><span class="team-section-caption">Позиции команды на турнирах</span></div>
+                <div class="team-placement-chart" id="teamPlacementChart">
+                    <div class="team-chart-empty"><span class="team-chart-mark">↗</span><strong>Результаты пока не добавлены</strong><small>Добавь турниры и занятые места в данных страницы</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer"><p>© 2026 kiiiskTV — Создатель Perf.</p></footer>
+<script src="../data/trophies.js"></script>
+<script src="../js/team-profile.js?v=3"></script>
+<script src="../holiday-theme.js?v=2" defer></script>
+</body>
+</html>

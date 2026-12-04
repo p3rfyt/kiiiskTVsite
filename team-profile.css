@@ -1,0 +1,155 @@
+/* =====================================================
+   KIIISKTV — TEAM PROFILE
+   Отдельный файл: правила не влияют на другие страницы.
+===================================================== */
+.team-profile-page{
+    --team-accent:var(--accent,#b7ff2a);
+    width:min(1180px,calc(100% - 40px));
+    margin:30px auto 58px;
+    color:#e9eeec;
+}
+.team-profile-back{display:inline-flex;align-items:center;gap:8px;margin:0 0 17px;color:#8f9995;text-decoration:none;font-size:11px;font-weight:750;transition:color .18s ease}
+.team-profile-back:hover{color:var(--team-accent)}
+/* Пять фиксированных колонок: подпись остаётся даже без фотографии. */
+.team-lineup{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:start;margin-bottom:14px}
+.team-lineup-slot{min-width:0;text-align:center}
+.team-lineup-slot.is-empty{visibility:hidden}
+.team-lineup-photo{width:100%;aspect-ratio:1/1.08;overflow:hidden;border:1px solid rgba(255,255,255,.075);border-radius:12px;background:linear-gradient(145deg,#1b2221,#101514)}
+.team-lineup-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+.team-lineup-nickname{display:block;margin-top:7px;overflow:hidden;color:#e8eee9;font-size:clamp(9px,1.15vw,13px);font-weight:850;letter-spacing:.015em;text-overflow:ellipsis;white-space:nowrap}
+.team-lineup-slot:not(:has(.team-lineup-photo img)) .team-lineup-photo{background:linear-gradient(145deg,#1b2221,#101514)}
+.team-identity-panel{display:flex;align-items:center;gap:17px;min-height:112px;padding:18px 21px;border:1px solid rgba(255,255,255,.075);border-radius:13px;background:linear-gradient(115deg,rgba(30,37,34,.98),rgba(15,19,18,.98));box-shadow:0 12px 28px rgba(0,0,0,.16)}
+.team-identity-logo{width:68px;height:68px;flex:0 0 68px;display:grid;place-items:center;border-radius:13px;background:rgba(183,255,42,.055);border:1px solid rgba(183,255,42,.15);padding:8px}
+.team-identity-logo img{width:100%;height:100%;object-fit:contain}
+.team-identity-copy{min-width:0}
+.team-kicker{display:block;margin-bottom:5px;color:var(--team-accent);font-size:9px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.team-identity-copy h1{margin:0;color:#f0f4f1;font-size:clamp(23px,3vw,31px);font-weight:900;letter-spacing:-.045em;line-height:1.1}
+.team-identity-copy p{margin:6px 0 0;color:#78827e;font-size:11px}
+.team-rank-box{margin-left:auto;min-width:140px;padding:11px 15px;border-left:1px solid rgba(255,255,255,.08);text-align:right}
+.team-rank-box span{display:block;color:#727d77;font-size:8px;font-weight:850;letter-spacing:.1em}
+.team-rank-box strong{display:block;margin-top:5px;color:var(--team-accent);font-size:26px;line-height:1}
+.team-profile-section{min-width:0;overflow:hidden;border:1px solid rgba(255,255,255,.075);border-radius:13px;background:linear-gradient(180deg,rgba(24,30,28,.98),rgba(14,18,17,.98));box-shadow:0 10px 26px rgba(0,0,0,.12)}
+.team-trophies-block{margin-top:16px;padding:0 14px 13px}
+.team-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 3px 12px;border-bottom:1px solid rgba(255,255,255,.065)}
+.team-section-heading h2{margin:0;color:#edf1ee;font-size:16px;font-weight:850;letter-spacing:-.02em}
+.team-section-caption{color:#77817c;font-size:10px}
+/* Лента использует те же карточки trophies.css, но вписана в секцию команды. */
+.team-trophies-block #teamTrophyRibbon .profile-trophy-ribbon{margin:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.team-trophies-block #teamTrophyRibbon .profile-trophy-ribbon__head{padding:10px 3px 8px}
+.team-trophies-block #teamTrophyRibbon .profile-trophy-ribbon__title{display:none}
+.team-trophies-block #teamTrophyRibbon .profile-trophy-ribbon__hint{display:none}
+.team-trophies-block #teamTrophyRibbon .profile-trophy-ribbon__track{margin:0 -14px}
+.team-trophies-block #teamTrophyRibbon .profile-trophy{flex-basis:170px;min-height:150px}
+.team-history-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:14px;margin-top:16px;align-items:stretch}
+.team-players-block,.team-name-history-block{padding:0 15px 15px}
+.team-player-history-list{display:flex;flex-direction:column;gap:7px;padding-top:12px}
+.team-history-player{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:43px;padding:8px 11px;border:1px solid rgba(255,255,255,.055);border-radius:9px;background:rgba(255,255,255,.018)}
+.team-history-player-main{display:flex;align-items:center;gap:10px;min-width:0}
+.team-history-player-main strong{overflow:hidden;color:#dce3de;font-size:12px;text-overflow:ellipsis;white-space:nowrap}
+.team-player-indicator{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#7e8983}
+.team-player-indicator.is-current{background:var(--team-accent);box-shadow:0 0 9px rgba(183,255,42,.3)}
+.team-player-status{flex:0 0 auto;padding:4px 8px;border-radius:5px;font-size:9px;font-weight:800}
+.team-player-status.is-current{color:var(--team-accent);background:rgba(183,255,42,.08)}
+.team-player-status.is-former{color:#929c96;background:rgba(255,255,255,.055)}
+.team-name-chart{min-height:150px;padding-top:12px}
+.team-chart-empty{min-height:138px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:16px;text-align:center;border:1px dashed rgba(255,255,255,.09);border-radius:9px;background:rgba(255,255,255,.012)}
+.team-chart-mark{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(183,255,42,.07);color:var(--team-accent);font-size:17px}
+.team-chart-empty strong{color:#bfc8c2;font-size:11px}
+.team-chart-empty small{max-width:260px;color:#69746e;font-size:9px;line-height:1.5}
+.team-chart-svg{width:100%;height:auto;display:block;overflow:visible}
+.team-chart-label{fill:#77827b;font-size:9px}
+.team-chart-line{fill:none;stroke:var(--team-accent);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.team-chart-dot{fill:#101513;stroke:var(--team-accent);stroke-width:2}
+.team-chart-grid{stroke:rgba(255,255,255,.08);stroke-dasharray:3 5}
+.team-name-events{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.team-name-event{padding:5px 8px;border:1px solid rgba(183,255,42,.13);border-radius:6px;background:rgba(183,255,42,.045);color:#b9c4bc;font-size:9px}
+.team-name-event strong{color:var(--team-accent)}
+@media(max-width:760px){.team-profile-page{width:min(100% - 26px,620px);margin-top:22px}.team-lineup{gap:6px}.team-lineup-photo{border-radius:8px}.team-history-layout{grid-template-columns:1fr}.team-identity-panel{padding:15px}.team-identity-logo{width:58px;height:58px;flex-basis:58px}}
+@media(max-width:480px){.team-profile-page{width:calc(100% - 20px)}.team-lineup{gap:4px}.team-lineup-photo{aspect-ratio:1/1.22;border-radius:6px}.team-identity-panel{gap:11px;min-height:92px;padding:12px}.team-identity-logo{width:48px;height:48px;flex-basis:48px;padding:6px}.team-identity-copy h1{font-size:21px}.team-identity-copy p{font-size:9px}.team-rank-box{min-width:83px;padding:8px 0 8px 8px}.team-rank-box span{font-size:7px}.team-rank-box strong{font-size:22px}.team-trophies-block{padding-right:9px;padding-left:9px}.team-trophies-block #teamTrophyRibbon .profile-trophy-ribbon__track{margin-right:-9px;margin-left:-9px}.team-trophies-block #teamTrophyRibbon .profile-trophy{flex-basis:145px}}
+
+/* Графики истории названий и турнирных результатов */
+.team-history-charts{display:grid;grid-template-columns:1fr;gap:14px;min-width:0}
+.team-history-charts>.team-profile-section{min-width:0}
+.team-placement-history-block{padding:13px 14px 12px}
+.team-placement-chart{min-height:145px;overflow:hidden}
+.team-placement-svg{display:block;width:100%;height:auto;min-height:130px;overflow:visible}
+.team-placement-grid{stroke:rgba(255,255,255,.09);stroke-width:1;stroke-dasharray:3 5}
+.team-placement-line{fill:none;stroke:var(--team-accent,#c8ff3d);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.team-placement-dot{fill:var(--team-accent,#c8ff3d);stroke:#151b17;stroke-width:2}
+.team-placement-label{fill:#dce5de;font-size:10px;font-weight:700}
+.team-placement-rank{fill:#aebbb2;font-size:9px;font-weight:650}
+.team-placement-axis{fill:#87958b;font-size:9px}
+.team-placement-legend{display:flex;justify-content:space-between;gap:8px;margin-top:5px;color:#8e9b92;font-size:9px}
+@media(max-width:760px){.team-history-charts{gap:12px}}
+
+/* Обновлённая визуализация мест: диапазоны и подписи турниров */
+.team-lineup-photo-link{display:block;color:inherit;text-decoration:none;border-radius:12px;outline-offset:3px}
+.team-lineup-photo-link:hover .team-lineup-photo{border-color:var(--team-accent);box-shadow:0 0 0 2px rgba(183,255,42,.12),0 8px 24px rgba(0,0,0,.25);transform:translateY(-2px)}
+.team-lineup-photo{transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.team-history-player-link{overflow:hidden;color:#dce3de;font-size:12px;font-weight:800;text-decoration:none;text-overflow:ellipsis;white-space:nowrap}
+.team-history-player-link:hover{color:var(--team-accent)}
+.team-name-history-list{display:grid;gap:8px;padding-top:12px}
+.team-name-history-item{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid rgba(255,255,255,.06);border-radius:9px;background:rgba(255,255,255,.02)}
+.team-name-history-year{min-width:48px;color:var(--team-accent);font-size:11px;font-weight:850;font-variant-numeric:tabular-nums}
+.team-name-history-item strong{color:#e0e7e2;font-size:12px}
+.team-placement-chart{overflow:visible}
+.team-placement-scroll{width:100%;overflow-x:auto;overflow-y:hidden;padding:4px 0 2px;scrollbar-color:rgba(183,255,42,.25) rgba(255,255,255,.04);scrollbar-width:thin}
+.team-placement-svg{width:100%;min-width:560px;min-height:0}
+.team-placement-rank{fill:#9aa69e;font-size:10px}
+.team-placement-bar{fill:rgba(183,255,42,.72);stroke:rgba(214,255,151,.9);stroke-width:1}
+.team-placement-entry:nth-of-type(odd) .team-placement-bar{fill:rgba(183,255,42,.48)}
+.team-placement-value{fill:#f0f5ef;font-size:12px;font-weight:900;paint-order:stroke;stroke:#111713;stroke-width:3px;stroke-linejoin:round}
+.team-placement-tournament{fill:#d2dbd4;font-size:10px;font-weight:750}
+.team-placement-year{fill:#7e8b82;font-size:9px}
+.team-placement-legend{flex-wrap:wrap;line-height:1.5}
+.team-placement-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:7px;margin-top:12px}
+.team-placement-result{display:flex;flex-direction:column;gap:4px;min-width:0;padding:9px 10px;border:1px solid rgba(255,255,255,.065);border-radius:8px;background:rgba(255,255,255,.022)}
+.team-placement-result strong{color:var(--team-accent);font-size:13px;font-weight:900}
+.team-placement-result span{color:#d3ddd5;font-size:10px;font-weight:750;line-height:1.35;overflow-wrap:anywhere}
+.team-placement-result small{color:#7f8b82;font-size:9px}
+@media(max-width:760px){.team-placement-results{grid-template-columns:repeat(2,minmax(0,1fr))}.team-placement-legend{display:grid;gap:3px}}
+@media(max-width:420px){.team-placement-results{grid-template-columns:1fr}}
+
+
+/* Масштаб профиля команды и читаемая история названий */
+.team-profile-page{width:min(1380px,calc(100% - 56px));margin-top:38px;margin-bottom:70px}
+.team-lineup{gap:14px;margin-bottom:20px}
+.team-lineup-photo{border-radius:15px;aspect-ratio:1/1.02}
+.team-lineup-nickname{font-size:clamp(12px,1.15vw,16px);margin-top:9px}
+.team-identity-panel{min-height:132px;padding:22px 26px;gap:21px}
+.team-identity-logo{width:82px;height:82px;flex-basis:82px}
+.team-identity-copy h1{font-size:clamp(28px,3.1vw,38px)}
+.team-identity-copy p{font-size:13px}
+.team-rank-box span{font-size:10px}.team-rank-box strong{font-size:32px}
+.team-profile-section{border-radius:16px}
+.team-trophies-block{margin-top:20px;padding:0 18px 17px}
+.team-section-heading{padding:19px 4px 15px}
+.team-section-heading h2{font-size:19px}
+.team-section-caption{font-size:12px}
+.team-trophies-block #teamTrophyRibbon .profile-trophy{flex-basis:205px;min-height:178px}
+.team-history-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;margin-top:20px}
+.team-players-block,.team-name-history-block{padding:0 19px 19px}
+.team-history-player{min-height:52px;padding:10px 14px}
+.team-history-player-main strong,.team-history-player-link{font-size:15px}
+.team-player-status{font-size:11px;padding:5px 10px}
+.team-history-charts{gap:18px}
+.team-name-chart{min-height:190px;padding-top:18px}
+.team-name-timeline{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;padding:25px 4px 6px}
+.team-name-timeline:before{content:"";position:absolute;left:12px;right:12px;top:36px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--team-accent),rgba(183,255,42,.12))}
+.team-name-timeline-item{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:112px;padding:28px 14px 13px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(255,255,255,.025)}
+.team-name-timeline-dot{position:absolute;top:4px;left:13px;width:16px;height:16px;border:4px solid #18201b;border-radius:50%;background:var(--team-accent);box-shadow:0 0 0 2px rgba(183,255,42,.22)}
+.team-name-timeline-year{color:var(--team-accent);font-size:13px;font-weight:900;font-variant-numeric:tabular-nums}
+.team-name-timeline-item strong{color:#f0f5f1;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+.team-name-timeline-item small{color:#829087;font-size:11px}
+.team-placement-history-block{padding:17px 18px 16px}
+.team-placement-chart{min-height:220px}
+.team-placement-svg{min-width:700px}
+.team-placement-scroll{padding:12px 0 8px}
+.team-placement-results{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:16px}
+.team-placement-result{padding:13px 14px;gap:6px;border-radius:10px}
+.team-placement-result strong{font-size:16px}
+.team-placement-result span{font-size:13px}
+.team-placement-result small{font-size:11px}
+.team-placement-tournament{font-size:12px}.team-placement-value{font-size:14px}.team-placement-rank{font-size:12px}.team-placement-year{font-size:11px}
+@media(max-width:760px){.team-profile-page{width:calc(100% - 28px);margin-top:24px}.team-history-layout{grid-template-columns:1fr}.team-name-timeline{grid-template-columns:1fr 1fr}.team-name-timeline:before{display:none}.team-name-timeline-item{min-height:100px}}
+@media(max-width:480px){.team-profile-page{width:calc(100% - 20px)}.team-identity-panel{min-height:100px;padding:13px}.team-identity-logo{width:56px;height:56px;flex-basis:56px}.team-section-heading h2{font-size:16px}.team-name-timeline{grid-template-columns:1fr}.team-name-timeline-item strong{font-size:14px}.team-placement-results{grid-template-columns:1fr}}

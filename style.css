@@ -3727,3 +3727,52 @@ body:has(.tournament-hero) .stat-value {
   object-fit: cover; /* Картинка полностью заполняет рамку без искажения пропорций */
   display: block;
 }
+
+
+
+
+
+/* =====================================================
+   KIIISKTV GLOBAL READABILITY SCALE — 10%
+   Shared rem-based layout/text grows gently; page-specific
+   stylesheets remain separate to prevent cross-page conflicts.
+===================================================== */
+html { font-size: 110%; }
+body.page-body { font-size: 1rem; }
+
+/* Tournament pages: undo overly compact text sizes while keeping layout intact. */
+body:has(.tournament-hero) .info-box { font-size: 12px !important; }
+body:has(.tournament-hero) .section-title { font-size: 22px !important; }
+body:has(.tournament-hero) .group-heading { font-size: 10px !important; }
+body:has(.tournament-hero) .team-card { min-height: 70px !important; padding: 12px 14px !important; }
+body:has(.tournament-hero) .team-name { font-size: 14px !important; }
+body:has(.tournament-hero) .team-name.text-lg { font-size: 16px !important; }
+body:has(.tournament-hero) .team-roster { font-size: 11px !important; }
+body:has(.tournament-hero) .badge,
+body:has(.tournament-hero) .badge-gold,
+body:has(.tournament-hero) .badge-silver,
+body:has(.tournament-hero) .badge-bronze,
+body:has(.tournament-hero) .prize-tag { font-size: 9px !important; }
+body:has(.tournament-hero) .bracket-header { font-size: 10px !important; }
+body:has(.tournament-hero) .match-team { min-height: 37px !important; font-size: 11px !important; }
+body:has(.tournament-hero) .team-badge { font-size: 9px !important; }
+body:has(.tournament-hero) .score-box { font-size: 10px !important; }
+body:has(.tournament-hero) .player-name { font-size: 13px !important; }
+body:has(.tournament-hero) .player-team { font-size: 10px !important; }
+body:has(.tournament-hero) .stat-label { font-size: 9px !important; }
+body:has(.tournament-hero) .stat-value { font-size: 12px !important; }
+
+/* Единая шапка и единые кнопки навигации на всех страницах сайта */
+.header{height:62px!important;min-height:62px!important;background:rgba(9,10,11,.88)!important;border-bottom:1px solid var(--line)!important;backdrop-filter:blur(18px) saturate(140%)!important;-webkit-backdrop-filter:blur(18px) saturate(140%)!important}
+.header-container{width:min(100%,1280px)!important;max-width:1280px!important;height:62px!important;min-height:62px!important;margin:0 auto!important;padding:0 18px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:14px!important}
+.nav-links{display:flex!important;flex-direction:row!important;align-items:center!important;gap:4px!important;flex-wrap:nowrap!important}
+.nav-item{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:34px!important;padding:7px 11px!important;border:1px solid transparent!important;border-radius:7px!important;color:#9ba3a1!important;font-size:12px!important;font-weight:700!important;line-height:1!important;white-space:nowrap!important;text-decoration:none!important}
+.nav-item:hover{color:var(--text)!important;background:rgba(255,255,255,.045)!important}
+.nav-item-active{color:var(--accent)!important;background:var(--accent-soft)!important;border-color:var(--accent-line)!important}
+@media(max-width:760px){.header{height:auto!important;min-height:62px!important}.header-container{height:auto!important;min-height:62px!important;flex-wrap:wrap!important;justify-content:center!important;padding:9px 12px!important;gap:8px!important}.nav-links{width:100%!important;justify-content:flex-start!important;overflow-x:auto!important;padding:2px 0 4px!important;scrollbar-width:none!important}.nav-links::-webkit-scrollbar{display:none!important}.nav-item{flex:0 0 auto!important;padding:7px 10px!important;font-size:11px!important}}
+
+/* Общий масштаб навигации — единый и чуть крупнее на всех страницах */
+.header-container{min-height:68px!important}
+.nav-item{font-size:13px!important;padding:8px 13px!important;min-height:38px!important}
+.logo-text{font-size:21px!important}
+@media(max-width:760px){.nav-item{font-size:12px!important;padding:8px 11px!important}}

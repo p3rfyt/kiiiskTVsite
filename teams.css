@@ -66,3 +66,331 @@
  .team-history th:nth-child(3),.team-history td:nth-child(3){display:none}
  .teams-heading{align-items:start;flex-direction:column}
 }
+
+/* =========================================
+   KIIISKTV — СТРАНИЦА СПИСКА КОМАНД
+   Стили ограничены .teams-page, чтобы не затрагивать
+   карточки команд в других разделах сайта.
+========================================= */
+
+.teams-page {
+    width: min(1180px, calc(100% - 40px));
+    max-width: 1180px;
+    margin: 38px auto 64px;
+    padding: 0;
+    color: #edf1f3;
+}
+
+/* Заголовок */
+
+.teams-page .teams-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin: 0 0 25px;
+    padding: 0 0 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.teams-page .teams-overline {
+    display: inline-block;
+    color: #c6ff32;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 7px;
+}
+
+.teams-page .teams-header h1 {
+    margin: 0;
+    color: #f3f5f6;
+    font-size: clamp(27px, 3vw, 34px);
+    line-height: 1.12;
+    font-weight: 850;
+    letter-spacing: -.7px;
+}
+
+.teams-page .teams-header p {
+    margin: 8px 0 0;
+    color: #929da7;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.teams-page .teams-count {
+    width: 78px;
+    height: 70px;
+    flex: 0 0 78px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #202a33;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 8px;
+}
+
+.teams-page .teams-count span {
+    color: #c6ff32;
+    font-size: 24px;
+    line-height: 1;
+    font-weight: 850;
+}
+
+.teams-page .teams-count small {
+    margin-top: 6px;
+    color: #8e9aa5;
+    font-size: 10px;
+}
+
+/* Список и карточки */
+
+.teams-page .teams-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.teams-page .team-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 48px 62px minmax(0, 1fr) auto 38px;
+    align-items: center;
+    gap: 17px;
+    min-height: 100px;
+    padding: 15px 20px;
+    overflow: hidden;
+    color: #edf1f3;
+    text-decoration: none;
+    background: linear-gradient(105deg, #202a33 0%, #252f39 100%);
+    border: 1px solid rgba(255, 255, 255, .075);
+    border-left: 3px solid #64717b;
+    border-radius: 7px;
+    transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.teams-page .team-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(198, 255, 50, .035), transparent 38%);
+    opacity: 0;
+    transition: opacity .2s ease;
+}
+
+.teams-page .team-card:hover {
+    background: linear-gradient(105deg, #293630 0%, #293640 100%);
+    border-color: rgba(198, 255, 50, .28);
+    border-left-color: #c6ff32;
+    transform: translateY(-2px);
+}
+
+.teams-page .team-card:hover::before {
+    opacity: 1;
+}
+
+.teams-page .team-card-rank,
+.teams-page .team-card-logo,
+.teams-page .team-card-info,
+.teams-page .team-card-stats,
+.teams-page .team-card-arrow {
+    position: relative;
+    z-index: 1;
+}
+
+.teams-page .team-card-rank {
+    color: #8996a1;
+    font-size: 15px;
+    font-weight: 800;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.teams-page .team-card-logo {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: #151e26;
+    border: 1px solid rgba(255, 255, 255, .09);
+    border-radius: 7px;
+}
+
+.teams-page .team-card-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    object-fit: contain;
+}
+
+.teams-page .team-card-info {
+    min-width: 0;
+}
+
+.teams-page .team-card-name {
+    margin: 0 0 6px;
+    color: #f1f4f5;
+    font-size: 19px;
+    line-height: 1.2;
+    font-weight: 850;
+    letter-spacing: -.2px;
+}
+
+.teams-page .team-card-roster {
+    color: #9ba7b1;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.teams-page .team-card-roster span {
+    padding: 0 5px;
+    color: #c6ff32;
+}
+
+.teams-page .team-card-stats {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    min-width: 112px;
+    padding-left: 18px;
+    border-left: 1px solid rgba(255, 255, 255, .08);
+}
+
+.teams-page .team-card-points {
+    color: #c6ff32;
+    font-size: 20px;
+    line-height: 1;
+    font-weight: 850;
+    font-variant-numeric: tabular-nums;
+}
+
+.teams-page .team-card-stats small {
+    color: #8f9ba5;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.teams-page .team-card-arrow {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    color: #98a4ad;
+    background: rgba(255, 255, 255, .045);
+    border-radius: 6px;
+    font-size: 19px;
+    transition: color .2s ease, background .2s ease, transform .2s ease;
+}
+
+.teams-page .team-card:hover .team-card-arrow {
+    color: #c6ff32;
+    background: rgba(198, 255, 50, .11);
+    transform: translate(2px, -2px);
+}
+
+/* Планшеты и телефоны */
+
+@media (max-width: 700px) {
+    .teams-page {
+        width: calc(100% - 28px);
+        margin: 27px auto 42px;
+    }
+
+    .teams-page .teams-header {
+        margin-bottom: 18px;
+        padding-bottom: 16px;
+    }
+
+    .teams-page .teams-header p {
+        max-width: 260px;
+        font-size: 12px;
+    }
+
+    .teams-page .teams-count {
+        width: 64px;
+        height: 60px;
+        flex-basis: 64px;
+    }
+
+    .teams-page .teams-count span {
+        font-size: 21px;
+    }
+
+    .teams-page .team-card {
+        grid-template-columns: 30px 48px minmax(0, 1fr) auto 30px;
+        gap: 10px;
+        min-height: 78px;
+        padding: 10px;
+    }
+
+    .teams-page .team-card-rank {
+        font-size: 12px;
+    }
+
+    .teams-page .team-card-logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .teams-page .team-card-name {
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+
+    .teams-page .team-card-roster {
+        font-size: 10px;
+    }
+
+    .teams-page .team-card-stats {
+        min-width: 66px;
+        padding-left: 9px;
+    }
+
+    .teams-page .team-card-points {
+        font-size: 16px;
+    }
+
+    .teams-page .team-card-stats small {
+        font-size: 8px;
+    }
+
+    .teams-page .team-card-arrow {
+        width: 28px;
+        height: 28px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 420px) {
+    .teams-page .team-card {
+        grid-template-columns: 25px 42px minmax(0, 1fr) 28px;
+        gap: 8px;
+    }
+
+    .teams-page .team-card-logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .teams-page .team-card-stats {
+        grid-column: 3;
+        align-items: flex-start;
+        min-width: 0;
+        padding: 5px 0 0;
+        border: 0;
+    }
+
+    .teams-page .team-card-arrow {
+        grid-column: 4;
+        grid-row: 1;
+    }
+
+    .teams-page .team-card-stats small {
+        font-size: 9px;
+    }
+}
