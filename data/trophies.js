@@ -9,6 +9,15 @@
  */
 
 window.KIIISK_TROPHIES = {
+
+    kwc: {
+        name: "Kiiisk Winter Cup 2026",
+        series: "Kiiisk Winter Cup",
+        image: "../Image/Trophies/kiiiskwinter.png",
+        date: "5-6 Декабря 2026",
+        href: "../tournament-kiiisk-7.html"
+
+    },
     
     ksc: {
         name: "Kiiisk School Cup 2026",
@@ -117,6 +126,7 @@ window.KIIISK_TROPHIES = {
 
 window.KIIISK_PLAYER_TROPHIES = {
     shitsuren: [
+        { id: "kwc", team: "Династия" },
         { id: "ksc", team: "Perf Team" },
     ],
 
@@ -149,6 +159,7 @@ window.KIIISK_PLAYER_TROPHIES = {
         { id: "wingman20", team: "Perf Team" } 
     ],
     pinkman: [
+        { id: "kwc", team: "Династия" },
         { id: "ksc", team: "Perf Team" },
         { id: "kdc3", team: "Perf Team" },
         { id: "wingman20", team: "Perf Team" }
