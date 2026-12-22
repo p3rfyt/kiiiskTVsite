@@ -141,7 +141,43 @@ window.KIIISK_RATING = {
         { "url": "", "nick": "mura", "realName": "name surname", "points": 135 },
         { "url": "", "nick": "lxhering", "realName": "name surname", "points": 135 }
       ]
-    }
+    },
+
+    {
+  "date": "19 ноября 2024 г.",
+  "players": [
+    { "url": "", "nick": "m1ksel", "realName": "Владислав Некрасов", "points": 714 },
+    { "url": "", "nick": "Inch3lR", "realName": "Родион Шурпатов", "points": 710 },
+    { "url": "", "nick": "Antyhype666", "realName": "Илья Игнатов", "points": 660 },
+    { "url": "", "nick": "P3rf", "realName": "Иван Поляков", "points": 546 },
+    { "url": "", "nick": "m1smi13", "realName": "Динала Дорошенко", "points": 532 },
+    { "url": "", "nick": "n1ksonik", "realName": "Никита", "points": 496 },
+    { "url": "", "nick": "zdcq", "realName": "Константин Шабанов", "points": 488 },
+    { "url": "", "nick": "Doroku", "realName": "Артур", "points": 480 },
+    { "url": "", "nick": "Kiiisk", "realName": "Максим", "points": 470 },
+    { "url": "", "nick": "Rog111", "realName": "Игорь", "points": 402 },
+    { "url": "", "nick": "JKINGWXLFY", "realName": "Даня", "points": 306 },
+    { "url": "", "nick": "demonic1", "realName": "Данил", "points": 300 },
+    { "url": "", "nick": "Redes", "realName": "Егор", "points": 230 },
+    { "url": "", "nick": "kalashZ", "realName": "Данилл", "points": 200 },
+    { "url": "", "nick": "Old Wh1te", "realName": "Александр", "points": 148 },
+    { "url": "", "nick": "lil_zhecca", "realName": "Евгений", "points": 144 },
+    { "url": "", "nick": "KillLlen", "realName": "Семен", "points": 142 },
+    { "url": "", "nick": "bekachy", "realName": "", "points": 140 },
+    { "url": "", "nick": "katanakez", "realName": "", "points": 140 },
+    { "url": "", "nick": "kowaysky", "realName": "", "points": 130 },
+    { "url": "", "nick": "Russakov", "realName": "Дмитрий", "points": 130 },
+    { "url": "", "nick": "foreveralon3", "realName": "Кирилл", "points": 98 },
+    { "url": "", "nick": "Ata4eskayaPanika", "realName": "Максим", "points": 94 },
+    { "url": "", "nick": "ENJ", "realName": "Дмитрий", "points": 90 },
+    { "url": "", "nick": "y0ungdaddy", "realName": "Кирилл", "points": 84 },
+    { "url": "", "nick": "broke", "realName": "Александр", "points": 80 },
+    { "url": "", "nick": "dr4ke", "realName": "Гарик", "points": 80 },
+    { "url": "", "nick": "kvizeee.vasilisa", "realName": "Илья", "points": 80 },
+    { "url": "", "nick": "a knife in the back", "realName": "Кирилл", "points": 70 },
+    { "url": "", "nick": "d1nkkkkk", "realName": "Сергей", "points": 68 }
+  ]
+}
 
   ]
 };
